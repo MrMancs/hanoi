@@ -12,7 +12,7 @@ public class HanoiApplication extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(HanoiApplication.class.getResource("hanoi-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 800, 600);
-        stage.setTitle("Hello!");
+        stage.setTitle("Hanoi Game");
         stage.setScene(scene);
         stage.show();
     }
